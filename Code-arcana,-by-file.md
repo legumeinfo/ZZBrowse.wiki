@@ -16,7 +16,10 @@ Defines the Manhattan plot in the Whole Genome view.
 
 ### global.R
 
-Add required Bioconductor packages at the top of this file.
+1. Declare required Bioconductor packages at the top of this file.
+2. Load required R packages here.
+3. Read from the organism files here.
+4. Defines colors for the Manhattan plots.
 
 ### pChart.R
 
@@ -32,7 +35,7 @@ Services API code goes here.
 
 ### startup.R
 
-Add required R packages here.
+Declare required R packages here.
 
 ### ui.R
 
@@ -40,4 +43,4 @@ Loads CSS scripts and JavaScript libraries.
 
 ### zChart.R
 
-Defines the chart showing genes on forward and reverse strands in the Chromosome view.
+Defines the chart of genes on forward and reverse strands in the Chromosome view.
