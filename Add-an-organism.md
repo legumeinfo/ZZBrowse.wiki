@@ -10,7 +10,7 @@ Line 4 - location (local or remote) of its annotations file (from step 1 above)
 Line 5 - chromosome prefix for annotations  
 Line 6 - base URL for Services API genomic linkage queries  
 Line 7 - chromosome name format, for sending chromosome-based queries to the Genome Context Viewer  
-Line 8 - column names, strand direction codes, and URL format for annotations table  
+Line 8 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
 3. In www/config/datasetProperties.csv, add a line for this organism's default dataset, following the pattern of Arabidopsis thaliana GWAS or Medicago truncatula GWAS.
 
