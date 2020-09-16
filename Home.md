@@ -1,4 +1,4 @@
-# ZBrowse home
+# ZBrowse
 
 ### Weblog post about our enhancements
 
