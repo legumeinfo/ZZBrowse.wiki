@@ -41,8 +41,8 @@ server.R
 
 jth_ref()  
 The cleanest way (that I could think of) to parametrize the code by species. For example,  
- input[[jth_ref("datasets", 1)]] and input$datasets are identical, and  
- input[[jth_ref("datasets", 2)]] and input$datasets2 are identical. This is a property of R lists.
+ `input[[jth_ref("datasets", 1)]]` and `input$datasets` are identical, and  
+ `input[[jth_ref("datasets", 2)]]` and `input$datasets2` are identical. This is a property of R lists.
 
 values <- reactiveValues()  
 values stores reactive quantities such as values$organism that are not part of reactive input or output.
