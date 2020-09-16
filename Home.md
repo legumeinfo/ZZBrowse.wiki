@@ -14,14 +14,6 @@ https://github.com/baxterlabZbrowse/ZBrowse
 Ziegler GR, Hartsock RH, Baxter I. (2015) Zbrowse: an interactive GWAS results browser. _PeerJ Computer Science_ 1:e3  
 https://doi.org/10.7717/peerj-cs.3
 
-### Required R packages
-(beyond those that came with the original ZBrowse)  
-jsonlite  
-Rsamtools  
-shinyjs  
-stringi  
-
-
 ### Manage tab
 
 In the original ZBrowse, the user had to specify the organism by hand, but now we infer the correct organism from the dataset.
