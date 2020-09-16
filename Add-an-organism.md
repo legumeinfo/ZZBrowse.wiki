@@ -10,7 +10,7 @@ Line 6 - base URL for Services API genomic linkage queries
 Line 7 - chromosome name format, for sending chromosome-based queries to the Genome Context Viewer  
 Line 8 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
-2. Make sure the annotations file(s) exists where you indicated in line 4.
+2. Make sure the annotations file exists where you indicated in line 4.
 
 3. In www/config/datasetProperties.csv, add a line for this organism's default dataset.
 
