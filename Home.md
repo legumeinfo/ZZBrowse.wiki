@@ -25,4 +25,4 @@ If unchecked, it ignores the current dataset, loads each trait into a separate d
 The default (Medicago truncatula GWAS and Arabidopsis thaliana GWAS) datasets contain no traits (at first), allowing you to stock them (with Append to Current Dataset checked) from local or remote files.
 
 Local Trait Files: Browse button  
-For “Javascript security reasons”, there appears to be no way to clear the display of which local files are scheduled to be loaded. However, changing the dataset should correctly clear the local file list in the background.
+For "JavaScript security reasons", there appears to be no way to clear the display of which local files are scheduled to be loaded. However, changing the dataset should correctly clear the local file list in the background.
