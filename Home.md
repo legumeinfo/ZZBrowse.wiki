@@ -84,18 +84,23 @@ A successful genomic linkage query returns nf gene families common to the two or
 ### New files
 (added since the original ZBrowse)
 
-buildAnnotations.R
+buildAnnotations.R  
 Reads the genome annotations from a (local or remote) GFF3 file.
 
-buildGWAS.R
+buildGWAS.R  
 Reads a “dataset” (GWAS data frame) from remote GWAS files.
 
-common.R
+common.R  
+Common code
 
-gChart.R
+gChart.R  
+Whole Genome view - Manhattan plot
 
-pChart.R
+pChart.R  
+Chromosome view - Manhattan plot
 
-servicesAPI.R
+servicesAPI.R  
+Services API code
 
-zChart.R
+zChart.R  
+Chromosome view - Genes on forward and reverse strands
