@@ -71,28 +71,3 @@ Gene family colors
 A successful genomic linkage query returns nf gene families common to the two organisms. We map them to nf colors, uniformly distributed along a rainbow color scheme from red to magenta.
   Advantage: as the rainbow has a familiar order, the user easily notices when the corresponding genes of organism 2 are “out of order” relative to organism 1.
   Disadvantage: for large nf, the colors of neighboring highlighted genes may be too similar to distinguish.
-
-
-### New files
-(added since the original ZBrowse)
-
-buildAnnotations.R  
-Reads the genome annotations from a (local or remote) GFF3 file.
-
-buildGWAS.R  
-Reads a “dataset” (GWAS data frame) from remote GWAS files.
-
-common.R  
-Common code
-
-gChart.R  
-Whole Genome view - Manhattan plot
-
-pChart.R  
-Chromosome view - Manhattan plot
-
-servicesAPI.R  
-Services API code
-
-zChart.R  
-Chromosome view - Genes on forward and reverse strands
