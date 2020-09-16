@@ -41,7 +41,7 @@ values stores reactive quantities such as values$organism that are not part of r
 
 observe()  
 Code in an observe() block gets executed when the user changes any reactive quantity (input$xxx, output$xxx, values$xxx) mentioned within it.  
-See the [https://shiny.rstudio.com/](Shiny documentation) for more details on reactive programming.
+See the [Shiny documentation](https://shiny.rstudio.com/) for more details on reactive programming.
 
 loadRemoteData()  
 Analogous to loadUserData() which is for local GWAS files.
