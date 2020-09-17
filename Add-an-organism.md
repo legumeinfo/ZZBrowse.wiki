@@ -7,7 +7,7 @@ Line 3 - forms of the organism name: Genus species,G.species,Gensp
 Line 4 - location (local or remote) of its annotations file  
 Line 5 - chromosome prefix for annotations  
 Line 6 - base URL for Services API genomic linkage queries  
-Line 7 - chromosome name format, for sending chromosome-based queries to the Genome Context Viewer  
+Line 7 - chromosome name formats: the first for sending chromosome-based queries to the Genome Context Viewer, the second for constructing them from the chromosome number returned from the GCV or Services API  
 Line 8 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
 2. Make sure the annotations file exists where you indicated in line 4.
