@@ -13,7 +13,10 @@ Line 7 - tags for constructing annotations table: strand column name, forward st
 
 3. In www/config/datasetProperties.csv, add a line for this organism's default dataset.
 
-4. In buildGWAS.R, add any remote GWAS URLs, specify their column names, and do any special handling.
+4. In buildGWAS.R, add any remote GWAS URLs, specify their column names, and do any special handling.  
+TODO: instructions for those on LIS data store.
 
 5. In server.R,
 If applicable, add the new organism and its default GWAS dataset to `legumeInfo.organisms` (? TODO: investigate eliminating this) and `legumeInfo.gwas` or `lis.datastore.gwas` (near the top of the file). You only need to do the latter if its GWAS data live on a remote server.
+
+6. GWAS data files: there must be a chromosome column whose name starts with "chr" (case-insensitive).
