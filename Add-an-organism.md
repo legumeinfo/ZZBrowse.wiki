@@ -5,9 +5,9 @@ Line 1 - the organism display name
 Line 2 - its chromosome lengths, either numeric or in the form _name_:_length_  
 Line 3 - forms of the organism name: Genus species,G.species,Gensp  
 Line 4 - location (local or remote) of its annotations file  
-Line 5 - chromosome name formats: (1) chromosome prefix for annotations, (2) format for display, (3-optional) for comparing display format to results returned by the Genome Context Viewer  
+Line 5 - chromosome name formats: (1) format for display, (2) full format in annotations file, (3) regex format for validating chromosome names returned by the Genome Context Viewer  
 Line 6 - base URL for Services API genomic linkage queries  
-Line 7 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
+Line 7 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format for returning gene links, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
 2. Make sure the annotations file exists where you indicated in line 4.
 
@@ -17,9 +17,3 @@ Line 7 - tags for constructing annotations table: strand column name, forward st
 
 5. In server.R,
 If applicable, add the new organism and its default GWAS dataset to `legumeInfo.organisms` (? TODO: investigate eliminating this) and `legumeInfo.gwas` or `lis.datastore.gwas` (near the top of the file). You only need to do the latter if its GWAS data live on a remote server.
-
-6. In zChart.R, if the annotations are local and require further parsing of the description field, do something similar to what I did for pigeonpea,  
-`  if (values[[jth_ref("organism", j)]] == "Pigeonpea") {`  
-`    # Extract the short description from the annotation`  
-`    ...`  
-`  }`
