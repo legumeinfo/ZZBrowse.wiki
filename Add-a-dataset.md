@@ -1,4 +1,4 @@
-### How to add an organism
+### How to add a dataset
 
 Not necessarily in this order,
 
@@ -16,7 +16,7 @@ Line 5 - chromosome name formats: (1) format for display, (2) full format in ann
 Line 6 - base URL for Services API genomic linkage queries  
 Line 7 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format for returning gene links, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
-3. In www/config/datasetProperties.csv, add a line for each of this organism's GWAS and/or QTL datasets.  
+3. In www/config/datasetProperties.csv, add a line for each of your new GWAS and/or QTL datasets.  
 dataset = the dataset's display name.  
 chrColumn = which column in the dataset contains the chromosome name. Note that this must begin with "chr" (case-insensitive).  
 bpColumn = which column contains the SNP position (for GWAS data) or interval center position (for QTL data).  
