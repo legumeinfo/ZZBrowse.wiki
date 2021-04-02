@@ -19,6 +19,10 @@ The cleanest way (that I could think of) to parametrize the code by species. For
 
 Defines the Manhattan plot in the Whole Genome view (across all chromosomes).
 
+### gChartMacro.R
+
+Defines the macro-synteny chart in the Whole Genome view. Macro-synteny blocks are color-coded by the species 1 chromosome. For species 2, it plots the corresponding blocks against their distance metric. Mouseover a block for more information.
+
 ### gcvMicroservices.R
 
 Implements the [GCV microservices](https://github.com/legumeinfo/gcv/wiki/Services-API-v2) calls.
@@ -33,6 +37,10 @@ Implements the [GCV microservices](https://github.com/legumeinfo/gcv/wiki/Servic
 ### pChart.R
 
 Defines the Manhattan plot in the Chromosome view (for the selected chromosome).
+
+### pChartMacro.R
+
+Defines the macro-synteny chart in the Chromosome view.
 
 ### server.R
 
