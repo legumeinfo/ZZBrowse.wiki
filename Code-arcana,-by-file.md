@@ -19,6 +19,10 @@ The cleanest way (that I could think of) to parametrize the code by species. For
 
 Defines the Manhattan plot in the Whole Genome view (across all chromosomes).
 
+### gcvMicroservices.R
+
+Implements the [GCV microservices](https://github.com/legumeinfo/gcv/wiki/Services-API-v2) calls.
+
 ### global.R
 
 1. Declare required Bioconductor packages at the top of this file.
@@ -32,7 +36,7 @@ Defines the Manhattan plot in the Chromosome view (for the selected chromosome).
 
 ### server.R
 
-The bulk of the action in ZBrowse occurs here.
+The bulk of the action in ZZBrowse occurs here.
 
 `values <- reactiveValues()`  
 `values` stores reactive quantities such as `values$organism` that are not part of reactive input or output.
@@ -48,10 +52,6 @@ Gene family colors
 A successful genomic linkage query returns _nf_ gene families common to the two organisms. We map them to _nf_ colors, uniformly distributed along a rainbow color scheme from red to magenta.  
   Advantage: as the rainbow has a familiar order, the user easily notices when the corresponding genes of organism 2 are "out of order" relative to those of organism 1.  
   Disadvantage: for large _nf_, the colors of neighboring highlighted genes may be too similar to distinguish.
-
-### servicesAPI.R
-
-These functions return a string of JavaScript code to invoke when the user clicks on a gene in a zChart (see `doClickOnLine` in that file). Be careful, R cannot detect JavaScript errors due to subtle things like missing semicolons!  
 
 ### startup.R
 
