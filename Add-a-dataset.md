@@ -45,8 +45,8 @@ For GWAS data that live elsewhere than DSCensor: in buildGWAS.R, add any remote 
 
 5. Other notes
 
-To do: buildQTL.R needs some generalization.
+To do: buildQTL.R needs generalization (waiting on a second dataset and adding the qtl tag to DSCensor). It needs no p-value column as it automatically generates a column of 0s and dynamically assigns the y-value for the QTL bars.
 
-Combined GWAS-QTL datasets: manually for now, though I am working on a script (merge-gwas-and-qtl.R) to do it.
+Combined GWAS-QTL datasets: manually for now, though I am working on a script (merge-gwas-and-qtl.R) to do it. For rows of QTL data, set the p-value column to 0.
 
 Also to do: investigate eliminating legumeInfo.organisms (unused?) from server.R
