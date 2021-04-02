@@ -1,5 +1,7 @@
 Input parameters for the micro-synteny-search service.
 
+![Genomic linkage options](img/opt-micro.png)
+
 **Neighbors**: Number of neighboring genes on either side of the selected gene.
 
 **Matched**: Minimum number (or fraction) of matching gene families.
