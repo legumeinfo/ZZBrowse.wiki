@@ -1,6 +1,6 @@
 Input parameters for the macro-synteny-blocks service.
 
-![Macro-synteny options](img/opt-macro.png)
+![Macro-synteny options](https://github.com/legumeinfo/ZZBrowse/blob/dev-legfedorg/img/opt-macro.png)
 
 **Matched**: Minimum number (or fraction) of matching gene families.
 
