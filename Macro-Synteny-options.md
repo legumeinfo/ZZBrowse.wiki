@@ -1,0 +1,11 @@
+Input parameters for the macro-synteny-blocks service.
+
+![Macro-synteny options](img/opt-macro.png)
+
+**Matched**: Minimum number (or fraction) of matching gene families.
+
+**Intermediate**: Maximum number (or fraction) of non-matching gene families.
+
+**Mask**: Maximum number of occurrences for a gene family.
+
+**Distance metric**: [Levenshtein](https://en.wikipedia.org/wiki/Levenshtein_distance) (normalized) or [Jaccard](https://en.wikipedia.org/wiki/Jaccard_index).
