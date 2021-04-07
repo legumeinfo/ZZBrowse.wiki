@@ -8,4 +8,4 @@ Input parameters for the macro-synteny-blocks service.
 
 **Mask**: Maximum number of occurrences for a gene family.
 
-**Distance metric**: [Levenshtein](https://en.wikipedia.org/wiki/Levenshtein_distance) (normalized) or [Jaccard](https://en.wikipedia.org/wiki/Jaccard_index).
+**Distance metric**: [Levenshtein](https://en.wikipedia.org/wiki/Levenshtein_distance) (normalized) or [Jaccard](https://en.wikipedia.org/wiki/Jaccard_index). Jaccard distance includes options for n-gram size and (if n > 1) whether to include reversals.
