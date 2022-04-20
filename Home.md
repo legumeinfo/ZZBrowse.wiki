@@ -2,8 +2,7 @@
 
 ### Weblog post about our enhancements
 
-http://dev.lis.ncgr.org:50003/en/blog/2020/07/20/zbrowse/  
-(TODO: post on legumefederation.org)
+https://www.legumeinfo.org/blog/2022/02/17/zzbrowse.html
 
 ### Original ZBrowse manuals
 
