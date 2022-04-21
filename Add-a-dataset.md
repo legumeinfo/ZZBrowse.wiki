@@ -4,10 +4,16 @@ Not necessarily in this order,
 
 1. Make sure that your annotations file exists on the LIS data store.
 
-2. Make sure your genetic marker files (in .gff3.gz and .gff3.gz.tbi format), and raw GWAS and/or QTL data files (in .tsv.gz format), exist on DSCensor, with a canonical_type of mrk/gwas/qtl respectively. ZZBrowse will use these to generate datasets from your raw data.  
-[To do: add something about the file specifications and how to list files on DSCensor.]
+2. Make sure your genetic marker files (in .gff3.gz and .gff3.gz.tbi format), and raw GWAS and/or QTL data files (in .tsv.gz format), exist in the LIS data store. ZZBrowse will use these to generate datasets from your raw data.  
 
-3. If your organism file does not already exist, create it in the organisms subdirectory.  
+3. **To do:** more thorough explanation of the data generation process ("Poor man's DSCensor").
+* Run the first part of datasets.R to scan the data store to create lists of GWAS and QTL data files and marker files.
+* The second part of datasets.R generates tables of traits and their ontology codes.
+* Back up, then delete any outdated ZZBrowse GWAS and QTL datasets from www/config/data
+* Launch ZZBrowse (or restart shiny-server), this detects that the files from step 3 no longer exist, and regenerates them from the data store. This can take a long time, but only needs to be done once (per data update or disaster).
+* Also run combine-gwas-qtl.R for each species to generate the combined GWAS-QTL datasets.
+
+4. If your organism file does not already exist, create it in the organisms subdirectory.  
 Line 1 - the organism display name  
 Line 2 - its chromosome lengths, either numeric or in the form _name_:_length_  
 Line 3 - forms of the organism name: _Genus species_,_G.species_,_Gensp_  
@@ -16,7 +22,7 @@ Line 5 - chromosome name formats: (1) format for display, (2) full format in ann
 Line 6 - base URL for Services API genomic linkage queries  
 Line 7 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format for returning gene links, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
-3. In www/config/datasetProperties.csv, add a line for each of your new GWAS and/or QTL datasets.  
+5. In www/config/datasetProperties.csv, add a line for each of your new GWAS and/or QTL datasets.  
 dataset = the dataset's display name.  
 chrColumn = which column in the dataset contains the chromosome name. Note that this must begin with "chr" (case-insensitive).  
 bpColumn = which column contains the SNP position (for GWAS data) or interval center position (for QTL data).  
@@ -36,17 +42,17 @@ SIaxisLimBool = whether to specify hard y-axis limits for interval data (always 
 SIaxisMin = hard bottom of interval y-axis (or 0 if SIaxisLimBool = FALSE).  
 SIaxisMax = hard bottom of interval y-axis (or 1 if SIaxisLimBool = FALSE).
 
-4. Tell ZZBrowse where to find your data:  
+6. Tell ZZBrowse where to find your data:  
 buildGWAS.R - add its lis.datastore.info  
 buildQTL.R - add its lis.datastore.info  
 server.R - add it to lis.datastore.gwas or lis.datastore.qtl
 
-For GWAS data that live elsewhere than DSCensor: in buildGWAS.R, add any remote GWAS URLs, specify their column names, and do any special handling.
+For GWAS data that live elsewhere than the data store: in buildGWAS.R, add any remote GWAS URLs, specify their column names, and do any special handling.
 
-5. Other notes
+7. Other notes
 
-To do: buildQTL.R needs generalization (waiting on a second dataset and adding the qtl tag to DSCensor). It needs no p-value column as it automatically generates a column of 0s and dynamically assigns the y-value for the QTL bars.
+buildQTL.R needs no p-value column as it automatically generates a column of 0s and dynamically assigns the y-value for the QTL bars.
 
-Combined GWAS-QTL datasets: manually for now, though I am working on a script (merge-gwas-and-qtl.R) to do it. For rows of QTL data, set the p-value column to 0.
+Combined GWAS-QTL datasets: use combine-gwas-qtl.R after generating the GWAS and QTL datasets.
 
 Also to do: investigate eliminating legumeInfo.organisms (unused?) from server.R
