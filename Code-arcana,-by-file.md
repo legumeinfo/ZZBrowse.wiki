@@ -6,6 +6,10 @@ Reads the genome annotations from a (local or remote) GFF3 file.
 
 Reads a "dataset" (GWAS data frame) from remote GWAS files.
 
+### buildQTL.R
+
+Reads a "dataset" (QTL data frame) from remote QTL files.
+
 ### common.R
 
 Miscellaneous useful functions go here.
@@ -65,9 +69,17 @@ A successful genomic linkage query returns _nf_ gene families common to the two 
 
 Declare required R packages here.
 
+### tour.csv
+
+Steps in the intro.js tour.
+
 ### ui.R
 
 Loads CSS scripts and JavaScript libraries.
+
+### userConfig.R
+
+User-configurable global variables.
 
 ### zChart.R
 
