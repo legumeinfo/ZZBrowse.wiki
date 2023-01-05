@@ -38,6 +38,10 @@ Implements the [GCV microservices](https://github.com/legumeinfo/gcv/wiki/Servic
 3. Read from the organism files here.
 4. Defines colors for the Manhattan plots.
 
+### ontologyTerms.R
+
+Loads various sets of ontology terms from their files.
+
 ### pChart.R
 
 Defines the Manhattan plot in the Chromosome view (for the selected chromosome).
