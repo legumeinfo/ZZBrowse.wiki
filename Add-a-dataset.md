@@ -18,7 +18,7 @@ Line 1 - the organism display name
 Line 2 - its chromosome lengths, either numeric or in the form _name_:_length_  
 Line 3 - forms of the organism name: _Genus species_,_G.species_,_Gensp_  
 Line 4 - URL or local file path of the annotations file (from step 1)  
-Line 5 - chromosome name formats: (1) format for display, (2) full format in annotations file, (3) regex format for validating chromosome names returned by the Genome Context Viewer  
+Line 5 - full chromosome name format, as in the annotations file. ZZBrowse will automatically create the short display format and matching regex from this.
 Line 6 - base URL for Services API genomic linkage queries  
 Line 7 - tags for constructing annotations table: strand column name, forward strand code, reverse strand code, start-of-gene column name, end-of-gene column name, URL format for returning gene links, gene id column name (to plug into URL format), gene name column name, chromosome column name, gene description column name  
 
